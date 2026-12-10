@@ -1,6 +1,7 @@
 # Long-Term Silviculture Trail BC
-LTST Shiny App (in developing)
 
+LTST Shiny App (Under Development)
+Please note that all data, information, and details currently presented in this application are mock-ups for demonstration purposes only and do not represent actual project data or findings.
 
 # Install required packages once
 ```
