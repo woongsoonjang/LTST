@@ -1,0 +1,22 @@
+# R session and RStudio local state
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Secrets and machine-specific settings
+.Renviron
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated outputs and temporary files
+/output/
+/outputs/
+/cache/
+/tmp/
