@@ -3,6 +3,7 @@ LTST Shiny App (in developing)
 
 
 # Install required packages once
+```
 required_packages <- c("shiny", "shinydashboard", 
   "shinydashboardPlus", "dplyr",
   "readr", "DT",
@@ -21,9 +22,12 @@ if (length(missing_packages) > 0) {
     repos = "https://cloud.r-project.org"
   )
 }
+```
 
 # Download and run the app locally
+```
 shiny::runGitHub(
   repo = "woongsoonjang/LTST",
   ref = "main"
 )
+```
