@@ -1,0 +1,43 @@
+EP,Date,Type,Title,Description
+EP703,2016,Establishment,Trial Established,Study site established and initial plots installed.
+EP703,2017,Measurement,Pre-treatment Measurement,Baseline survival height and vegetation measurements completed.
+EP703,2018,Treatment,Commercial Thinning,Commercial thinning treatment implemented.
+EP703,2018,Measurement,Post-treatment Measurement,Initial post-treatment assessment completed.
+EP703,2023,Measurement,5-year Measurement,Fifth-year survival and growth assessment completed.
+EP1219,2015,Establishment,Trial Established,Planting trial established with replicated treatment blocks.
+EP1219,2016,Treatment,Site Preparation,Mechanical site preparation treatment completed.
+EP1219,2018,Measurement,2-year Measurement,Early establishment and competing vegetation measured.
+EP1219,2021,Measurement,5-year Measurement,Five-year growth assessment completed.
+EP1905,2014,Establishment,Trial Established,Regeneration monitoring trial established.
+EP1905,2015,Measurement,Pre-treatment Measurement,Baseline soil and seedling measurements recorded.
+EP1905,2016,Treatment,Vegetation Control,Vegetation control treatment applied.
+EP1905,2019,Measurement,3-year Measurement,Seedling survival and height growth measured.
+EP1234,2017,Establishment,Trial Established,Forest renewal trial established.
+EP1234,2018,Treatment,Fertilization,Fertilizer treatment applied to designated plots.
+EP1234,2019,Measurement,1-year Measurement,First-year response monitoring completed.
+EP1234,2022,Measurement,5-year Measurement,Five-year growth and health measurement completed.
+EP5678,2013,Establishment,Trial Established,Long-term spacing trial established.
+EP5678,2014,Treatment,Spacing Treatment,Initial stand spacing treatment completed.
+EP5678,2016,Measurement,2-year Measurement,Stem density and height assessment completed.
+EP5678,2023,Measurement,10-year Measurement,Ten-year stand development measurement completed.
+EP0123,2018,Establishment,Trial Established,Seedling establishment trial initiated.
+EP0123,2019,Measurement,1-year Measurement,First growing-season survival assessment completed.
+EP0123,2020,Treatment,Brushing,Manual brushing treatment completed.
+EP0123,2022,Measurement,4-year Measurement,Post-brushing seedling response assessed.
+EP4567,2012,Establishment,Trial Established,Provenance trial established.
+EP4567,2013,Measurement,Pre-treatment Measurement,Initial provenance and microsite data collected.
+EP4567,2017,Measurement,5-year Measurement,Fifth-year survival and growth assessment completed.
+EP4567,2022,Measurement,10-year Measurement,Ten-year provenance performance assessment completed.
+EP1212,2016,Establishment,Trial Established,Climate adaptation trial established.
+EP1212,2017,Treatment,Assisted Migration,Seed sources planted outside their historic range.
+EP1212,2019,Measurement,2-year Measurement,Early survival and frost damage assessment completed.
+EP1212,2024,Measurement,7-year Measurement,Seven-year growth and adaptation measurement completed.
+EP2580,2015,Establishment,Trial Established,Mixed-species trial established.
+EP2580,2016,Treatment,Underplanting,Shade-tolerant seedlings planted beneath residual canopy.
+EP2580,2018,Measurement,3-year Measurement,Underplant survival and growth measured.
+EP2580,2021,Treatment,Release Treatment,Competing vegetation removed around crop trees.
+EP2580,2024,Measurement,9-year Measurement,Nine-year mixed-species performance measured.
+EP7891,2019,Establishment,Trial Established,Soil rehabilitation trial established.
+EP7891,2020,Treatment,Soil Decompaction,Compacted planting areas mechanically decompacted.
+EP7891,2021,Measurement,1-year Measurement,Initial soil condition and survival monitoring completed.
+EP7891,2024,Measurement,4-year Measurement,Four-year regeneration performance assessed.

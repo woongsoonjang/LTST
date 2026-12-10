@@ -1,0 +1,81 @@
+EP_KEY,SITE_NAME,Year,Measurement_Age,Species,Treatment,Mean_Height_m,Mean_DBH_cm,Mean_Volume_m3_ha,Mean_Ring_Width_mm,Survival_pct,N_Trees
+EP703,Elk Bay,2016,1,Douglas-fir,Control,0.62,1.1,0.08,2.84,95,120
+EP703,Elk Bay,2018,3,Douglas-fir,Control,1.78,3.8,1.95,2.56,92,116
+EP703,Elk Bay,2021,6,Douglas-fir,Control,4.62,9.4,18.70,2.21,89,112
+EP703,Elk Bay,2024,9,Douglas-fir,Control,7.85,15.6,59.40,1.86,87,109
+EP703,Elk Bay,2016,1,Douglas-fir,Fertilized,0.67,1.2,0.09,3.06,96,122
+EP703,Elk Bay,2018,3,Douglas-fir,Fertilized,2.05,4.4,2.55,2.81,94,119
+EP703,Elk Bay,2021,6,Douglas-fir,Fertilized,5.35,10.8,24.80,2.48,91,115
+EP703,Elk Bay,2024,9,Douglas-fir,Fertilized,9.12,17.8,76.30,2.03,89,112
+EP1219,Date Creek,2015,1,Western redcedar,Control,0.48,0.9,0.05,2.34,94,118
+EP1219,Date Creek,2017,3,Western redcedar,Control,1.31,2.9,1.08,2.10,91,114
+EP1219,Date Creek,2020,6,Western redcedar,Control,3.47,7.5,12.85,1.79,88,110
+EP1219,Date Creek,2023,9,Western redcedar,Control,6.18,12.9,43.60,1.51,85,106
+EP1219,Date Creek,2015,1,Western redcedar,Partial cut,0.52,1.0,0.06,2.46,95,120
+EP1219,Date Creek,2017,3,Western redcedar,Partial cut,1.49,3.3,1.34,2.28,93,117
+EP1219,Date Creek,2020,6,Western redcedar,Partial cut,3.96,8.2,15.92,1.96,90,113
+EP1219,Date Creek,2023,9,Western redcedar,Partial cut,6.94,14.1,51.85,1.66,88,110
+EP1905,Walker Creek,2014,1,White spruce,Control,0.57,1.0,0.07,2.72,96,124
+EP1905,Walker Creek,2016,3,White spruce,Control,1.62,3.5,1.66,2.38,93,119
+EP1905,Walker Creek,2019,6,White spruce,Control,4.12,8.9,16.42,2.05,90,115
+EP1905,Walker Creek,2022,9,White spruce,Control,7.28,14.8,52.18,1.71,87,111
+EP1905,Walker Creek,2014,1,White spruce,Broadleaf thinning,0.60,1.1,0.08,2.83,96,124
+EP1905,Walker Creek,2016,3,White spruce,Broadleaf thinning,1.82,4.0,2.14,2.67,95,122
+EP1905,Walker Creek,2019,6,White spruce,Broadleaf thinning,4.86,10.1,22.96,2.32,92,118
+EP1905,Walker Creek,2022,9,White spruce,Broadleaf thinning,8.41,16.7,67.74,1.93,90,115
+EP1234,Red Rock,2017,1,Hybrid spruce,Control,0.65,1.2,0.09,2.96,95,121
+EP1234,Red Rock,2019,3,Hybrid spruce,Control,1.91,4.0,2.19,2.58,92,116
+EP1234,Red Rock,2022,6,Hybrid spruce,Control,4.93,10.0,21.84,2.18,89,111
+EP1234,Red Rock,2025,9,Hybrid spruce,Control,8.23,16.5,66.57,1.78,86,106
+EP1234,Red Rock,2017,1,Hybrid spruce,Adaptive thinning,0.68,1.2,0.10,3.10,96,122
+EP1234,Red Rock,2019,3,Hybrid spruce,Control,2.08,4.4,2.62,2.76,94,119
+EP1234,Red Rock,2022,6,Hybrid spruce,Adaptive thinning,5.48,11.1,27.71,2.43,91,114
+EP1234,Red Rock,2025,9,Hybrid spruce,Adaptive thinning,9.26,18.1,82.94,2.02,89,111
+EP5678,Beaver Creek,2016,1,Lodgepole pine,Low density,0.54,1.0,0.06,2.64,95,120
+EP5678,Beaver Creek,2018,3,Lodgepole pine,Low density,1.57,3.4,1.52,2.34,92,116
+EP5678,Beaver Creek,2021,6,Lodgepole pine,Low density,4.01,8.7,15.78,2.02,88,110
+EP5678,Beaver Creek,2024,9,Lodgepole pine,Low density,7.04,14.5,48.92,1.68,85,106
+EP5678,Beaver Creek,2016,1,Lodgepole pine,High density,0.50,0.9,0.05,2.51,96,122
+EP5678,Beaver Creek,2018,3,Lodgepole pine,High density,1.42,3.0,1.23,2.17,94,119
+EP5678,Beaver Creek,2021,6,Lodgepole pine,High density,3.58,7.7,11.46,1.82,91,114
+EP5678,Beaver Creek,2024,9,Lodgepole pine,High density,6.21,12.7,34.88,1.49,88,110
+EP0123,Cluxewe River,2017,1,Interior spruce,Control,0.51,0.9,0.05,2.49,94,118
+EP0123,Cluxewe River,2018,2,Interior spruce,Control,1.04,2.1,0.38,2.34,91,114
+EP0123,Cluxewe River,2020,4,Interior spruce,Control,2.68,5.7,5.94,2.03,88,110
+EP0123,Cluxewe River,2023,7,Interior spruce,Control,5.74,12.1,37.48,1.67,84,105
+EP0123,Cluxewe River,2017,1,Interior spruce,Site preparation,0.58,1.0,0.07,2.76,95,120
+EP0123,Cluxewe River,2018,2,Interior spruce,Site preparation,1.21,2.5,0.52,2.63,94,118
+EP0123,Cluxewe River,2020,4,Interior spruce,Site preparation,3.18,6.7,8.63,2.32,91,114
+EP0123,Cluxewe River,2023,7,Interior spruce,Site preparation,6.77,14.2,50.96,1.94,88,110
+EP4567,Goat Island,2017,1,Subalpine fir,Control,0.44,0.8,0.04,2.18,93,116
+EP4567,Goat Island,2019,3,Subalpine fir,Control,1.22,2.7,0.94,1.93,89,111
+EP4567,Goat Island,2022,6,Subalpine fir,Control,3.28,7.1,10.76,1.62,84,105
+EP4567,Goat Island,2025,9,Subalpine fir,Control,5.81,12.2,37.91,1.31,79,99
+EP4567,Goat Island,2017,1,Subalpine fir,Drought mitigation,0.49,0.9,0.05,2.36,94,118
+EP4567,Goat Island,2019,3,Subalpine fir,Drought mitigation,1.43,3.1,1.21,2.14,92,115
+EP4567,Goat Island,2022,6,Subalpine fir,Control,3.86,8.3,15.68,1.86,88,110
+EP4567,Goat Island,2025,9,Subalpine fir,Drought mitigation,6.82,14.3,50.84,1.54,84,105
+EP1212,Hudson Bay,2015,1,Western hemlock,Control,0.60,1.1,0.08,2.88,95,121
+EP1212,Hudson Bay,2017,3,Western hemlock,Control,1.73,3.7,1.84,2.51,92,116
+EP1212,Hudson Bay,2020,6,Western hemlock,Control,4.48,9.5,19.62,2.10,89,111
+EP1212,Hudson Bay,2023,9,Western hemlock,Control,7.91,15.8,60.44,1.72,86,106
+EP1212,Hudson Bay,2015,1,Western hemlock,Shelterwood,0.63,1.1,0.09,3.01,96,122
+EP1212,Hudson Bay,2017,3,Western hemlock,Shelterwood,1.89,4.1,2.24,2.71,94,119
+EP1212,Hudson Bay,2020,6,Western hemlock,Shelterwood,4.98,10.5,24.85,2.31,91,114
+EP1212,Hudson Bay,2023,9,Western hemlock,Shelterwood,8.79,17.5,75.60,1.93,89,111
+EP2580,Ghost Bar,2015,1,Western hemlock,Control,0.55,1.0,0.06,2.70,95,120
+EP2580,Ghost Bar,2016,2,Western hemlock,Control,1.06,2.2,0.40,2.55,92,116
+EP2580,Ghost Bar,2018,4,Western hemlock,Control,2.71,5.8,6.12,2.18,89,111
+EP2580,Ghost Bar,2021,7,Western hemlock,Control,5.82,12.3,38.61,1.80,85,106
+EP2580,Ghost Bar,2015,1,Western hemlock,Underplanting,0.58,1.0,0.07,2.83,96,122
+EP2580,Ghost Bar,2016,2,Western hemlock,Underplanting,1.17,2.4,0.49,2.71,94,119
+EP2580,Ghost Bar,2018,4,Western hemlock,Underplanting,3.07,6.5,8.05,2.39,91,114
+EP2580,Ghost Bar,2021,7,Western hemlock,Underplanting,6.58,13.8,49.82,1.99,88,110
+EP7891,Mount Everest,2014,1,Western hemlock,Control,0.59,1.1,0.08,2.86,95,121
+EP7891,Mount Everest,2016,3,Western hemlock,Control,1.70,3.6,1.76,2.49,92,117
+EP7891,Mount Everest,2019,6,Western hemlock,Control,4.40,9.3,19.08,2.09,89,112
+EP7891,Mount Everest,2022,9,Western hemlock,Control,7.77,15.4,57.93,1.70,86,107
+EP7891,Mount Everest,2014,1,Western hemlock,Retention system,0.62,1.1,0.09,2.98,96,123
+EP7891,Mount Everest,2016,3,Western hemlock,Retention system,1.88,4.0,2.12,2.66,94,120
+EP7891,Mount Everest,2019,6,Western hemlock,Retention system,4.95,10.4,24.36,2.28,91,115
+EP7891,Mount Everest,2022,9,Western hemlock,Retention system,8.67,17.1,72.48,1.90,89,112
